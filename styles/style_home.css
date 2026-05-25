@@ -1,0 +1,562 @@
+/***************************************************              GENERAL RESET STYLES             ***************************************************/
+html, body, div, span, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+abbr, address, cite, code,
+del, dfn, em, img, ins, kbd, q, samp,
+small, strong, sub, sup, var,
+b, i,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section, summary,
+time, mark, audio, video {
+    margin:0;
+    padding:0;
+    border:0;
+    outline:0;
+    font-size:100%;
+    vertical-align:baseline;
+    background:transparent;
+}
+* {box-sizing: border-box;}
+*:focus {outline: none;}
+body {line-height:1;}
+article,aside,details,figcaption,figure,
+footer,header,hgroup,menu,nav,section {
+    display:block;
+}
+nav ul {list-style:none;}
+ol, ul {
+  	list-style-type:unset;
+	margin:0;
+	padding:0;
+}
+a {
+    margin:0;
+    padding:0;
+    font-size:100%;
+    vertical-align:baseline;
+    background:transparent;
+		text-decoration:none;
+}
+a:hover {text-decoration:none;}
+table {
+    border-collapse:collapse;
+    border-spacing:0;
+}
+img {
+	border-style:none;
+	max-width:100%;
+}
+form fieldset {
+	margin:0;
+	padding:0;
+	border:none;
+}
+input, textarea, select {
+	vertical-align:middle;
+	color:#000;
+	padding:0;
+}
+input, select {vertical-align:middle;}
+input::-webkit-input-placeholder{color:#000;}
+input:focus::-webkit-input-placeholder{color:#000;}
+/*
+@media (min-width: 1921px){}
+@media (width: 1920px){}
+@media (min-width: 1440px) and (max-width: 1919px) {}
+@media (min-width: 1360px) and (max-width: 1439px) {}
+@media (min-width: 1280px) and (max-width: 1359px) {}
+@media (min-width: 1024px) and (max-width: 1279px) {}
+@media (min-width: 768px) and (max-width: 1023px) {}
+@media (min-width: 375px) and (max-width: 767px) {}
+@media (min-width: 320px) and (max-width: 374px) {}
+*/
+/*
+@media (max-width: 1919px) {}
+@media (max-width: 1439px) {}
+@media (max-width: 1279px) {}
+@media (max-width: 767px) {}
+*/
+#wrapper {
+	display:block;
+	position:relative;
+	width:100%;
+	height:100%;
+}
+.layout {
+  display: block;
+  position:relative;
+  overflow: hidden;
+  width:1200px;
+	margin:0 auto 0 auto;
+}
+header,
+main,
+footer,
+section {
+  display: block;
+  position:relative;
+  overflow: hidden;
+  width: 100%;
+}
+#content {
+  display: block;
+  position:relative;
+  overflow: hidden;
+  width: 100%;
+}
+
+
+
+
+
+.head{
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+  height: 573px;
+  background-color: #000;
+}
+.left{
+  display: block;
+  margin-top: 10px;
+  
+}
+.left img{
+  width: 413px;
+  height: 551px;
+  border-radius: 70px;
+}
+.center{
+  display: block;
+
+}
+h1{
+     position: relative;
+			font-family: "Roboto";
+			font-style: italic;
+			font-weight: 400;
+			font-size: 64px;
+    	line-height: 90px;
+			color:white;
+      margin-top: 126px;
+
+}
+p{
+ position: relative;
+			font-family: "Roboto";
+			font-style: normal;
+			font-weight: 400;
+			font-size: 20px;
+    	line-height: 32px;
+			color:white;
+      margin-top: 74px;
+}
+
+.right{
+  display: block;
+  
+}
+.right img{
+  border-radius: 50%;
+  height: 504px;
+  width: 504px;
+  margin-top: 28px;
+} 
+.about_me{
+  display: block;
+}
+.about_me .layout h1{
+  position: relative;
+			font-family: "Roboto";
+			font-style: italic;
+			font-weight: 600;
+			font-size: 64px;
+    	line-height: 90px;
+			color:black;
+      margin-top: 30px;
+      margin-bottom: 26px;
+}
+.box{
+  display: block;
+  width: 1200px;
+  height: 370px;
+  background-color: #ac73c2;
+  border-radius: 40px;
+  text-align: center; 
+}
+.box_text1{
+      position: relative;
+			font-family: "Roboto";
+			font-style: italic;
+			font-weight: 400;
+			font-size: 24px;
+      line-height: 30px;
+			color:white;
+      margin: 0;
+      padding-top: 40px;       
+}
+.box_text2{
+      position: relative;
+			font-family: "Roboto";
+			font-style: italic;
+			font-weight: 400;
+			font-size: 24px;
+      line-height: 30px;
+			color:white;
+      margin: 0;
+      padding-top: 24px;
+      padding-bottom: 35px;      
+}
+.box_text3{
+      position: relative;
+			font-family: "Roboto";
+			font-style: italic;
+			font-weight: 400;
+			font-size: 24px;
+      line-height: 30px;
+			color:white;
+      margin: 0;      
+}
+.my_skills{
+  display: block;
+}
+.my_skills .layout h1{
+  position: relative;
+			font-family: "Roboto";
+			font-style: italic;
+			font-weight: 600;
+			font-size: 64px;
+    	line-height: 90px;
+			color:black;
+      margin-top: 30px;
+      margin-bottom: 26px;
+}
+.box_title{
+  display: flex;
+  justify-content: flex-start;
+}
+.box_title h2{
+  position: relative;
+			font-family: "Roboto";
+			font-style: normal;
+			font-weight: 500;
+			font-size: 32px;
+      line-height: 30px;
+			color:white;
+      margin-top: 47px; 
+      margin-right: 84px;
+}
+.box_title_1{
+  display: block;
+  margin-left: 64px;
+}
+.box_title_2{
+  display: block;
+  margin-left: 44px;
+}
+.box_title_3{
+  display: block;
+  margin-left: 34px;
+}
+.box_text{
+  display: flex;
+  justify-content: flex-start;
+  position: relative;
+			font-family: "Roboto";
+			font-style: italic;
+			font-weight: 400;
+			font-size: 20px;
+      line-height: 30px;
+			color:white;
+      margin-top: 46px;
+}
+.box_letter_1{
+display: block;
+text-align: start;
+margin-left: 98px;
+}
+.box_letter_2{
+display: block;
+text-align: start;
+margin-left: 140px;
+}
+.box_letter_3{
+display: block;
+text-align: start;
+margin-left: 190px;
+}
+.my_works{
+  display: block;
+}
+.my_works .layout h1{
+  position: relative;
+			font-family: "Roboto";
+			font-style: italic;
+			font-weight: 600;
+			font-size: 64px;
+    	line-height: 90px;
+			color:black;
+      margin-top: 30px;
+      margin-bottom: 26px;
+}
+.box_img{
+  display: flex;
+  justify-content: flex-start;
+  padding-top: 21px;
+}
+.box_img_1{
+  display: block;
+  width: 180px;
+  height: 267px;
+  margin-left: 102px;
+}
+img{
+  height: 267px;
+  width: 360px;
+}
+.box_img_2{
+  display: block;
+  width: 342px;
+  height: 267px;
+  margin-left: 96px;
+}
+.box_img_3{
+  display: block;
+  width: 362px;
+  height: 267px;
+  margin-left: 70px;
+}
+.box_description{
+  display: flex;
+  justify-content: flex-start;
+}
+.box_descrp_1{
+      display: block;
+      margin-left: 60px;     
+}
+.box_descrp_2{
+      display: block;
+      margin-left: 110px;     
+}
+.box_descrp_3{
+      display: block;
+      margin-left: 174px;     
+}
+.box_description p{
+   position: relative;
+			font-family: "Roboto";
+			font-style: normal;
+			font-weight: 500;
+			font-size: 24px;
+      line-height: 30px;
+			color:white;
+      margin: 0;
+      text-align: center;
+}
+.link_project {
+     color: black;
+     margin: 33px 1px;
+    float: right;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 23px;
+}
+.link_project:hover {
+  color: #ea5353;
+}
+footer{
+background-color: #000;
+ height: 190px;
+}
+.foot{
+  display: flex;
+  justify-content: space-between;  
+}
+.left{
+  display: block;
+  margin-top: 10px;
+  margin-left: 30px;
+}
+.foot h2{
+  position: relative;
+			font-family: "Roboto";
+			font-style: italic;
+			font-weight: 400;
+			font-size: 36px;
+    	line-height: 42px;
+			color:white;
+      margin-top: 50px;      
+}
+.right{
+  display: block;  
+}
+.right h3{
+  position: relative;
+			font-family: "Roboto";
+			font-style: italic;
+			font-weight: 400;
+			font-size: 24px;
+    	line-height: 42px;
+			color:white;
+      margin-top: 17px;
+      margin-right: 50px;
+    
+}
+.right_imgs{
+  display: flex;
+  justify-content: flex-end;
+  margin-right: 76px;
+}
+.right_img_1{  
+  display: block;
+}
+.right_img_1 a img{  
+  height: 80px;
+  width: 80px;  
+  } 
+  .right_img_2{
+    display: block;
+    margin: 0 30px 0 30px;
+  }
+  .right_img_2 a img{  
+  height: 80px;
+  width: 80px;  
+  } 
+  .right_img_3 a img{  
+  height: 80px;
+  width: 80px;  
+  } 
+  .maked{
+  display: block;
+  background-color: #FECAFF;
+}
+.maked_img{
+  display: block;
+}
+.maked_top{
+  display: flex;
+  justify-content: space-around;  
+  margin-top: 45px;
+  margin-bottom: 68px;
+}
+.maked_top_left{
+  display: block; 
+}
+.maked_top_left img{
+  display: block;
+  width: 384px;
+  height: 570px; 
+  border-radius: 20px;
+}
+.maked_top_right{
+  display: block;  
+}
+.maked_top_right img{
+display: block;
+width: 226px;
+height: 570px;
+border-radius: 20px;
+}
+
+.maked_button{
+  display: flex;
+  justify-content: space-between;
+}
+.maked_button_left{
+  display: block;
+}
+.maked_button_left img{
+  display: block;
+  width: 485px;
+  height: 275px;
+  border-radius: 20px;
+}
+.maked_button_right{
+  display: block;
+}
+.maked_button_right img{
+  display: block;
+  width: 485px;
+  height:268px;
+  border-radius: 20px;
+}
+.maked .layout{
+  width: 996px;
+}
+.top{
+  position: relative;
+			font-family: "Roboto";
+			font-style: normal;
+			font-weight: 600;
+			font-size: 32px;
+    	line-height: 30px;
+			color:black;    
+      padding-top: 88px;          
+      text-align: center;
+}
+.bottom{
+   position: relative;
+			font-family: "Roboto";
+			font-style: normal;
+			font-weight: 600;
+			font-size: 32px;
+    	line-height: 30px;
+			color:black;    
+      padding-top: 53px;
+      padding-bottom: 35px;      
+      text-align: center;
+}
+.maked_text{
+  position: relative;
+			font-family: "Roboto";
+			font-style: normal;
+			font-weight: 400;
+			font-size: 24px;
+      line-height: 30px;
+			color:black; 
+     margin-left: 120px;    
+}
+.link{
+  display: block;
+  width: 384px;
+     height: 96px;
+     background-color:#C874FF;
+     border-radius: 30px;
+     margin: 0 auto;
+     margin-bottom: 56px;
+}
+.link:hover{
+  display: block; 
+     background-color:#ea5353;
+     border-radius: 30px;
+     margin: 0 auto;
+     margin-bottom: 56px;
+}
+.link_index{
+  position: relative;		    
+}
+.link p{
+	font-family: "Roboto";
+			font-style: normal;
+			font-weight: 600;
+			font-size: 30px;
+      line-height: 42px;
+			color:black;  
+      text-align: center;
+}
+.link p:hover{
+  font-family: "Roboto";
+			font-style: normal;
+			font-weight: 600;
+			font-size: 30px;
+      line-height: 42px;
+			color:rgb(255, 255, 255);  
+      text-align: center;
+}
+
+
+
+
